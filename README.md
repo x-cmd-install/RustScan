@@ -32,27 +32,27 @@ Total: **9,954** lines of code across **25** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.4.1` (2025-02-23)
-- **Last commit**: 2026-11-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 20,889 · **Forks**: 1,432 · **Open issues**: 294 · **Contributors**: 100
+- **Stars**: 20,905 · **Forks**: 1,435 · **Open issues**: 294 · **Contributors**: 101
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 441 · **Open PRs**: 19 · **Closed issues**: 283 · **Open issues**: 11 · **Commits**: 1073
+- **Releases**: 22 · **Merged PRs**: 441 · **Open PRs**: 21 · **Closed issues**: 283 · **Open issues**: 11 · **Commits**: 1074
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 17 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 8 | 19 | 0 | 0 | 10 |
-| 90d | 2026-09-07 | 0 | 27 | 19 | 5 | 1 | 44 |
-| last180d | 2026-06-09 | 0 | 37 | 19 | 5 | 1 | 50 |
-| 360d | 2025-12-11 | 0 | 72 | 19 | 7 | 1 | 78 |
-| last720d | 2024-12-16 | 1 | 152 | 19 | 25 | 5 | 268 |
+| 30d | 2026-11-08 | 0 | 0 | 13 | 0 | 0 | 1 |
+| last60d | 2026-10-09 | 0 | 8 | 21 | 0 | 0 | 11 |
+| 90d | 2026-09-09 | 0 | 26 | 21 | 5 | 1 | 44 |
+| last180d | 2026-06-11 | 0 | 37 | 21 | 5 | 1 | 51 |
+| 360d | 2025-12-13 | 0 | 72 | 21 | 7 | 1 | 79 |
+| last720d | 2024-12-18 | 1 | 152 | 21 | 25 | 5 | 266 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for RustScan lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:04Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:05:32Z._
