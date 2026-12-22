@@ -14,12 +14,12 @@ x install RustScan
 
 ## Code insight
 
-Total: **10,002** lines of code across **25** files in the top 5 languages.
+Total: **10,294** lines of code across **25** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 4,991 | 0 | 0 | 2 |
-| Rust | 3,580 | 193 | 552 | 15 |
+| Rust | 3,872 | 212 | 612 | 15 |
 | Toml | 1,066 | 14 | 13 | 3 |
 | Yaml | 346 | 180 | 72 | 4 |
 | Makefile | 16 | 0 | 5 | 1 |
@@ -32,27 +32,27 @@ Total: **10,002** lines of code across **25** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.4.1` (2025-02-23)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-22
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 20,990 · **Forks**: 1,437 · **Open issues**: 294 · **Contributors**: 105
+- **Stars**: 20,997 · **Forks**: 1,440 · **Open issues**: 294 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 454 · **Open PRs**: 8 · **Closed issues**: 283 · **Open issues**: 11 · **Commits**: 1090
+- **Releases**: 22 · **Merged PRs**: 462 · **Open PRs**: 0 · **Closed issues**: 283 · **Open issues**: 11 · **Commits**: 1098
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 12 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-22 | 0 | 17 | 8 | 0 | 0 | 27 |
-| 90d | 2026-09-22 | 0 | 35 | 8 | 4 | 1 | 53 |
-| last180d | 2026-06-24 | 0 | 48 | 8 | 5 | 1 | 63 |
-| 360d | 2025-12-26 | 0 | 83 | 8 | 7 | 1 | 94 |
-| last720d | 2024-12-31 | 1 | 161 | 8 | 22 | 5 | 276 |
+| 30d | 2026-11-22 | 0 | 12 | 0 | 0 | 0 | 25 |
+| last60d | 2026-10-23 | 0 | 25 | 0 | 0 | 0 | 35 |
+| 90d | 2026-09-23 | 0 | 42 | 0 | 4 | 1 | 61 |
+| last180d | 2026-06-25 | 0 | 56 | 0 | 5 | 1 | 71 |
+| 360d | 2025-12-27 | 0 | 91 | 0 | 7 | 1 | 102 |
+| last720d | 2025-01-01 | 1 | 168 | 0 | 22 | 5 | 284 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for RustScan lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:22:57Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:42:17Z._
