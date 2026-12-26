@@ -14,14 +14,14 @@ x install RustScan
 
 ## Code insight
 
-Total: **20,498** lines of code across **53** files in the top 5 languages.
+Total: **20,897** lines of code across **55** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,958 | 396 | 1,770 | 42 |
+| Rust | 15,266 | 422 | 1,849 | 44 |
 | Json | 4,991 | 0 | 0 | 2 |
-| Toml | 1,085 | 29 | 16 | 3 |
 | Yaml | 346 | 180 | 72 | 4 |
+| Toml | 176 | 32 | 15 | 3 |
 | Xml | 70 | 1 | 0 | 2 |
 
 ## Source
@@ -31,42 +31,53 @@ Total: **20,498** lines of code across **53** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `2.4.1` (2025-02-23)
-- **Last commit**: 2026-12-24
-- **Assets in release**: 9
+- **Latest**: `3.0.0` (2026-12-25)
+- **Last commit**: 2026-12-25
+- **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 21,017 · **Forks**: 1,440 · **Open issues**: 294 · **Contributors**: 106
+- **Stars**: 21,020 · **Forks**: 1,438 · **Open issues**: 294 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 474 · **Open PRs**: 0 · **Closed issues**: 294 · **Open issues**: 0 · **Commits**: 1110
+- **Releases**: 23 · **Merged PRs**: 479 · **Open PRs**: 2 · **Closed issues**: 294 · **Open issues**: 0 · **Commits**: 1115
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 24 | 0 | 0 | 0 | 37 |
-| last60d | 2026-10-26 | 0 | 37 | 0 | 0 | 0 | 47 |
-| 90d | 2026-09-26 | 0 | 54 | 0 | 4 | 0 | 73 |
-| last180d | 2026-06-28 | 0 | 67 | 0 | 6 | 0 | 83 |
-| 360d | 2025-12-30 | 0 | 102 | 0 | 8 | 0 | 114 |
-| last720d | 2025-01-04 | 1 | 179 | 0 | 27 | 0 | 293 |
+| 30d | 2026-11-26 | 1 | 29 | 2 | 0 | 0 | 42 |
+| last60d | 2026-10-27 | 1 | 42 | 2 | 0 | 0 | 52 |
+| 90d | 2026-09-27 | 1 | 58 | 2 | 4 | 0 | 78 |
+| last180d | 2026-06-29 | 1 | 71 | 2 | 6 | 0 | 88 |
+| 360d | 2025-12-31 | 1 | 107 | 2 | 8 | 0 | 119 |
+| last720d | 2025-01-05 | 2 | 184 | 2 | 27 | 0 | 298 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [aarch64-linux-rustscan.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/aarch64-linux-rustscan.zip) | 2.0 MiB | `native/linux/arm64` |
-| [aarch64-macos-rustscan.tar.gz.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/aarch64-macos-rustscan.tar.gz.zip) | 1.8 MiB | `native/darwin/arm64` |
-| [rustscan.deb.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/rustscan.deb.zip) | 3.8 MiB | `other` |
-| [x86-linux-rustscan.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/x86-linux-rustscan.zip) | 1.9 MiB | `other` |
-| [x86-windows-rustscan.exe.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/x86-windows-rustscan.exe.zip) | 1.7 MiB | `native/win/x64` |
-| [x86_64-linux-rustscan.tar.gz.1.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/x86_64-linux-rustscan.tar.gz.1.zip) | 2.1 MiB | `native/linux/x64` |
-| [x86_64-linux-rustscan.tar.gz.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/x86_64-linux-rustscan.tar.gz.zip) | 2.1 MiB | `native/linux/x64` |
-| [x86_64-macos-rustscan.tar.gz.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/x86_64-macos-rustscan.tar.gz.zip) | 1.9 MiB | `native/darwin/x64` |
-| [x86_64-windows-rustscan.exe.zip](https://github.com/bee-san/RustScan/releases/download/2.4.1/x86_64-windows-rustscan.exe.zip) | 2.0 MiB | `native/win/x64` |
+| [aarch64-linux-rustscan.tar.gz](https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-linux-rustscan.tar.gz) | 2.0 MiB | `native/linux/arm64` |
+| [aarch64-linux-rustscan.tar.gz.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-linux-rustscan.tar.gz.sha256) | 96 B | `native/linux/arm64` |
+| [aarch64-macos-rustscan.tar.gz](https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-macos-rustscan.tar.gz) | 1.9 MiB | `native/darwin/arm64` |
+| [aarch64-macos-rustscan.tar.gz.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-macos-rustscan.tar.gz.sha256) | 96 B | `native/darwin/arm64` |
+| [aarch64-windows-rustscan.zip](https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-windows-rustscan.zip) | 1.8 MiB | `native/win/arm64` |
+| [aarch64-windows-rustscan.zip.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-windows-rustscan.zip.sha256) | 95 B | `native/win/arm64` |
+| [armv7-linux-rustscan.tar.gz](https://github.com/bee-san/RustScan/releases/download/3.0.0/armv7-linux-rustscan.tar.gz) | 2.0 MiB | `native/linux/arm` |
+| [armv7-linux-rustscan.tar.gz.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/armv7-linux-rustscan.tar.gz.sha256) | 94 B | `native/linux/arm` |
+| [rustscan_3.0.0-1_amd64.deb](https://github.com/bee-san/RustScan/releases/download/3.0.0/rustscan_3.0.0-1_amd64.deb) | 1.8 MiB | `runtime/deb/amd64` |
+| [SHA256SUMS](https://github.com/bee-san/RustScan/releases/download/3.0.0/SHA256SUMS) | 941 B | `other` |
+| [x86-linux-rustscan.tar.gz](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86-linux-rustscan.tar.gz) | 2.1 MiB | `native/unknown` |
+| [x86-linux-rustscan.tar.gz.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86-linux-rustscan.tar.gz.sha256) | 92 B | `other` |
+| [x86-windows-rustscan.zip](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86-windows-rustscan.zip) | 1.7 MiB | `native/win/x64` |
+| [x86-windows-rustscan.zip.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86-windows-rustscan.zip.sha256) | 91 B | `native/win/x64` |
+| [x86_64-linux-rustscan.tar.gz](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-linux-rustscan.tar.gz) | 2.3 MiB | `native/linux/x64` |
+| [x86_64-linux-rustscan.tar.gz.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-linux-rustscan.tar.gz.sha256) | 95 B | `native/linux/x64` |
+| [x86_64-macos-rustscan.tar.gz](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-macos-rustscan.tar.gz) | 2.1 MiB | `native/darwin/x64` |
+| [x86_64-macos-rustscan.tar.gz.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-macos-rustscan.tar.gz.sha256) | 95 B | `native/darwin/x64` |
+| [x86_64-windows-rustscan.zip](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-windows-rustscan.zip) | 2.0 MiB | `native/win/x64` |
+| [x86_64-windows-rustscan.zip.sha256](https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-windows-rustscan.zip.sha256) | 94 B | `native/win/x64` |
 
 ## Improve this data
 
@@ -77,4 +88,4 @@ Install metadata for RustScan lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:48:31Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:42:03Z._
