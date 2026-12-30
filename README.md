@@ -37,22 +37,22 @@ Total: **23,700** lines of code across **63** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 21,042 · **Forks**: 1,439 · **Open issues**: 297 · **Contributors**: 106
+- **Stars**: 21,050 · **Forks**: 1,440 · **Open issues**: 297 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 486 · **Open PRs**: 6 · **Closed issues**: 294 · **Open issues**: 3 · **Commits**: 1122
+- **Releases**: 25 · **Merged PRs**: 486 · **Open PRs**: 7 · **Closed issues**: 294 · **Open issues**: 3 · **Commits**: 1122
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 36 | 6 | 0 | 3 | 49 |
-| last60d | 2026-10-30 | 3 | 46 | 6 | 0 | 3 | 59 |
-| 90d | 2026-09-30 | 3 | 64 | 6 | 2 | 3 | 61 |
-| last180d | 2026-07-02 | 3 | 77 | 6 | 6 | 3 | 94 |
-| 360d | 2026-01-03 | 3 | 114 | 6 | 8 | 3 | 126 |
-| last720d | 2025-01-08 | 4 | 190 | 6 | 27 | 3 | 305 |
+| 30d | 2026-11-30 | 3 | 36 | 7 | 0 | 3 | 49 |
+| last60d | 2026-10-31 | 3 | 46 | 7 | 0 | 3 | 59 |
+| 90d | 2026-10-01 | 3 | 57 | 7 | 0 | 3 | 61 |
+| last180d | 2026-07-03 | 3 | 77 | 7 | 6 | 3 | 94 |
+| 360d | 2026-01-04 | 3 | 114 | 7 | 8 | 3 | 126 |
+| last720d | 2025-01-09 | 4 | 190 | 7 | 27 | 3 | 304 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for RustScan lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:01:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:05:52Z._
