@@ -14,11 +14,11 @@ x install RustScan
 
 ## Code insight
 
-Total: **23,700** lines of code across **63** files in the top 5 languages.
+Total: **25,642** lines of code across **66** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,062 | 473 | 2,122 | 52 |
+| Rust | 20,004 | 582 | 2,279 | 55 |
 | Json | 4,991 | 0 | 0 | 2 |
 | Yaml | 346 | 180 | 72 | 4 |
 | Toml | 183 | 38 | 15 | 3 |
@@ -32,27 +32,27 @@ Total: **23,700** lines of code across **63** files in the top 5 languages.
 ## Release
 
 - **Latest**: `4.0.1` (2026-12-27)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-31
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 21,054 · **Forks**: 1,441 · **Open issues**: 297 · **Contributors**: 106
+- **Stars**: 21,059 · **Forks**: 1,444 · **Open issues**: 297 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 486 · **Open PRs**: 7 · **Closed issues**: 294 · **Open issues**: 3 · **Commits**: 1122
+- **Releases**: 25 · **Merged PRs**: 487 · **Open PRs**: 8 · **Closed issues**: 294 · **Open issues**: 3 · **Commits**: 1123
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 28 | 7 | 0 | 3 | 49 |
-| last60d | 2026-11-01 | 3 | 46 | 7 | 0 | 3 | 59 |
-| 90d | 2026-10-02 | 3 | 54 | 7 | 0 | 3 | 61 |
-| last180d | 2026-07-04 | 3 | 77 | 7 | 6 | 3 | 94 |
-| 360d | 2026-01-05 | 3 | 114 | 7 | 8 | 3 | 126 |
-| last720d | 2025-01-10 | 4 | 190 | 7 | 27 | 3 | 304 |
+| 30d | 2026-12-02 | 3 | 28 | 8 | 0 | 3 | 50 |
+| last60d | 2026-11-02 | 3 | 47 | 8 | 0 | 3 | 60 |
+| 90d | 2026-10-03 | 3 | 55 | 8 | 0 | 3 | 62 |
+| last180d | 2026-07-05 | 3 | 78 | 8 | 6 | 3 | 95 |
+| 360d | 2026-01-06 | 3 | 115 | 8 | 8 | 3 | 127 |
+| last720d | 2025-01-11 | 4 | 191 | 8 | 27 | 3 | 305 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for RustScan lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:10:21Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:38:31Z._
